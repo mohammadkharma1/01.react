@@ -1,6 +1,7 @@
 import styles from "./App.module.css";
 import { randomNumber } from "./random.words.tsx";
 
+
 import Card from "./Card";
 import List from "./List";
 import Pawn from "./Pawn";
@@ -73,6 +74,19 @@ function App () {
         <RandomWords />
       </div>
     </div>
+   
+
+export function App() {
+  return (
+    <div>
+      {/* Dein anderer Code hier... */}
+
+      <Countdown start={10} />
+    </div>
+  );
+}
+
+export default App;
   )
 }
  

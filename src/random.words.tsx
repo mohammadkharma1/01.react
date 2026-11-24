@@ -10,7 +10,7 @@ const words = [
   "Katze",
   "Sonne",
   "Maschine"
-  "Stern",
+  
 ];
 
 export const randomNumber = Array.from({ length: 8 }, () => ({
